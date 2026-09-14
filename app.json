@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "MaxTheService",
+    "slug": "maxtheservice-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0D2353",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.maxtheservice.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow MaxTheService to use your camera for scanning product barcodes at checkout.",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0D2353"
+      },
+      "package": "com.maxtheservice.mobile",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "usesCleartextTraffic": true
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow MaxTheService to scan product barcodes."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9ad01c6e-5977-4d86-841f-b8f151736a80"
+      }
+    }
+  }
+}
